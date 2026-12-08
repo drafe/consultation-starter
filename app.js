@@ -3,7 +3,7 @@ const question = document.querySelector('#question');
 const error = document.querySelector('#error');
 const status = document.querySelector('#status');
 
-const emptyQuestionMessage = 'Опишите, на каком шаге вы застряли и что уже попробовали.';
+const emptyQuestionMessage = 'Укажите номер лабораторной, команду запуска и первую ошибку.';
 
 form.addEventListener('submit', (event) => {
   event.preventDefault();
